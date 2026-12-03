@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "source": "eastmoney fundf10 fhsp",
   "funds": {
     "512890": {
@@ -259,6 +259,14 @@
     "563020": {
       "name": "红利低波ETF易方达",
       "records": [
+        {
+          "year": "2026",
+          "recordDate": "2026-12-08",
+          "exDate": "2026-12-09",
+          "per10": 0.12,
+          "payDate": "2026-12-14",
+          "perUnit": 0.012
+        },
         {
           "year": "2026",
           "recordDate": "2026-09-10",
