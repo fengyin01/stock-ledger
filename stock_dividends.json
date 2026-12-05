@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-05",
   "source": "eastmoney RPT_SHAREBONUS_DET (snapshot)",
   "stocks": {
     "300014": {
@@ -5762,7 +5762,7 @@
       "records": [
         {
           "ps": 1.003,
-          "planText": "10派10.03元(含税)",
+          "planText": "10派10.03元(含税,扣税后9.027元)",
           "planDate": "2026-03-28",
           "recordDate": "2026-07-09",
           "exDate": "2026-07-10",
@@ -12128,7 +12128,7 @@
           "exDate": "2026-12-07",
           "progress": "实施分配",
           "reportDate": "2026-06-30",
-          "divYield": 1.7433751742999999
+          "divYield": 1.7170329670000002
         },
         {
           "ps": 0.49000000000000005,
@@ -21937,7 +21937,7 @@
           "exDate": "2026-12-09",
           "progress": "实施分配",
           "reportDate": "2026-09-30",
-          "divYield": 0.6968641115
+          "divYield": 0.7142857143
         },
         {
           "ps": 0.25,
@@ -26447,7 +26447,7 @@
           "exDate": "2026-12-10",
           "progress": "实施分配",
           "reportDate": "2026-06-30",
-          "divYield": 1.378138569
+          "divYield": 1.4046565326
         },
         {
           "ps": 2.06,
@@ -28257,7 +28257,7 @@
           "exDate": "2026-12-11",
           "progress": "实施分配",
           "reportDate": "2026-06-30",
-          "divYield": 2.3211169284
+          "divYield": 2.2580645161
         },
         {
           "ps": 0.0953,
@@ -30342,7 +30342,7 @@
           "exDate": "2015-10-14",
           "progress": "实施分配",
           "reportDate": "2015-06-30",
-          "divYield": null
+          "divYield": 1.4958863126
         },
         {
           "ps": 0.3,
@@ -30352,7 +30352,7 @@
           "exDate": "2015-05-21",
           "progress": "实施分配",
           "reportDate": "2014-12-31",
-          "divYield": 0.7479431563
+          "divYield": null
         },
         {
           "ps": 0.5,
@@ -34396,7 +34396,7 @@
           "exDate": "1992-03-23",
           "progress": "实施分配",
           "reportDate": "1991-12-31",
-          "divYield": 1.652892562
+          "divYield": 1.6406890894
         },
         {
           "ps": 0.3,
