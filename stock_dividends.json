@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "source": "eastmoney RPT_SHAREBONUS_DET (snapshot)",
   "stocks": {
     "300014": {
@@ -26195,6 +26195,16 @@
       "name": "交通银行",
       "records": [
         {
+          "ps": 0.16799999999999998,
+          "planText": "10派1.68元(含税,扣税后1.512元)",
+          "planDate": "2026-08-29",
+          "recordDate": "2026-12-10",
+          "exDate": "2026-12-11",
+          "progress": "实施分配",
+          "reportDate": "2026-06-30",
+          "divYield": 1.875
+        },
+        {
           "ps": 0.1684,
           "planText": "10派1.684元(含税,扣税后1.5156元)",
           "planDate": "2026-03-28",
@@ -30342,7 +30352,7 @@
           "exDate": "2015-10-14",
           "progress": "实施分配",
           "reportDate": "2015-06-30",
-          "divYield": null
+          "divYield": 1.4958863126
         },
         {
           "ps": 0.3,
@@ -30352,7 +30362,7 @@
           "exDate": "2015-05-21",
           "progress": "实施分配",
           "reportDate": "2014-12-31",
-          "divYield": 0.7479431563
+          "divYield": null
         },
         {
           "ps": 0.5,
@@ -31609,6 +31619,16 @@
     "601988": {
       "name": "中国银行",
       "records": [
+        {
+          "ps": 0.119,
+          "planText": "10派1.19元(含税,扣税后1.071元)",
+          "planDate": "2026-08-29",
+          "recordDate": "2026-12-10",
+          "exDate": "2026-12-11",
+          "progress": "实施分配",
+          "reportDate": "2026-06-30",
+          "divYield": 1.6301369863000001
+        },
         {
           "ps": 0.1169,
           "planText": "10派1.169元(含税,扣税后1.0521元)",
