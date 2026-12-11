@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "source": "eastmoney RPT_SHAREBONUS_DET (snapshot)",
   "stocks": {
     "300014": {
@@ -8015,6 +8015,16 @@
     "600132": {
       "name": "重庆啤酒",
       "records": [
+        {
+          "ps": 1.3,
+          "planText": "10派13.00元(含税,扣税后11.70元)",
+          "planDate": "2026-11-17",
+          "recordDate": "2026-12-17",
+          "exDate": "2026-12-18",
+          "progress": "实施分配",
+          "reportDate": "2026-06-30",
+          "divYield": 2.8914590747
+        },
         {
           "ps": 1.2,
           "planText": "10派12.00元(含税,扣税后10.80元)",
@@ -20862,7 +20872,7 @@
           "exDate": "2026-12-16",
           "progress": "实施分配",
           "reportDate": "2026-09-30",
-          "divYield": null
+          "divYield": 1.2103746398
         },
         {
           "ps": 0.9,
@@ -26212,7 +26222,7 @@
           "exDate": "2026-12-11",
           "progress": "实施分配",
           "reportDate": "2026-06-30",
-          "divYield": null
+          "divYield": 1.9221967963
         },
         {
           "ps": 0.1684,
@@ -28277,7 +28287,7 @@
           "exDate": "2026-12-11",
           "progress": "实施分配",
           "reportDate": "2026-06-30",
-          "divYield": null
+          "divYield": 2.3170731707
         },
         {
           "ps": 0.0953,
@@ -31277,7 +31287,7 @@
           "exDate": "2026-12-14",
           "progress": "实施分配",
           "reportDate": "2026-06-30",
-          "divYield": null
+          "divYield": 1.6694352158999999
         },
         {
           "ps": 0.2029,
@@ -31647,7 +31657,7 @@
           "exDate": "2026-12-11",
           "progress": "实施分配",
           "reportDate": "2026-06-30",
-          "divYield": null
+          "divYield": 1.6620111731999998
         },
         {
           "ps": 0.1169,
@@ -34436,7 +34446,7 @@
           "exDate": "1992-03-23",
           "progress": "实施分配",
           "reportDate": "1991-12-31",
-          "divYield": null
+          "divYield": 1.652892562
         },
         {
           "ps": 0.3,
