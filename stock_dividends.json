@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "source": "eastmoney RPT_SHAREBONUS_DET (snapshot)",
   "stocks": {
     "300014": {
@@ -14305,6 +14305,16 @@
     "600519": {
       "name": "贵州茅台",
       "records": [
+        {
+          "ps": 25.6,
+          "planText": "10派256.00元(含税,扣税后230.40元)",
+          "planDate": "2026-11-28",
+          "recordDate": "2026-12-17",
+          "exDate": "2026-12-18",
+          "progress": "实施分配",
+          "reportDate": "2026-09-30",
+          "divYield": 1.6601815824
+        },
         {
           "ps": 28.02423,
           "planText": "10派280.2423元(含税)",
@@ -49033,6 +49043,16 @@
     "000166": {
       "name": "申万宏源",
       "records": [
+        {
+          "ps": 0.05,
+          "planText": "10派0.50元(含税,扣税后0.45元)",
+          "planDate": "2026-08-28",
+          "recordDate": "2026-12-18",
+          "exDate": "2026-12-21",
+          "progress": "实施分配",
+          "reportDate": "2026-06-30",
+          "divYield": 1.1737089202
+        },
         {
           "ps": 0.075,
           "planText": "10派0.75元(含税,扣税后0.675元)",
