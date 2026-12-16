@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "source": "eastmoney fundf10 fhsp",
   "funds": {
     "512890": {
@@ -166,6 +166,14 @@
     "513630": {
       "name": "港股低波红利ETF摩根",
       "records": [
+        {
+          "year": "2026",
+          "recordDate": "2026-12-17",
+          "exDate": "2026-12-18",
+          "per10": 0.02,
+          "payDate": "2026-12-29",
+          "perUnit": 0.002
+        },
         {
           "year": "2026",
           "recordDate": "2026-11-19",
