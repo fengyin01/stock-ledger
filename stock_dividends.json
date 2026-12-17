@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "source": "eastmoney RPT_SHAREBONUS_DET (snapshot)",
   "stocks": {
     "300014": {
@@ -30382,7 +30382,7 @@
           "exDate": "2015-10-14",
           "progress": "实施分配",
           "reportDate": "2015-06-30",
-          "divYield": 1.4958863126
+          "divYield": null
         },
         {
           "ps": 0.3,
@@ -30392,7 +30392,7 @@
           "exDate": "2015-05-21",
           "progress": "实施分配",
           "reportDate": "2014-12-31",
-          "divYield": null
+          "divYield": 0.7479431563
         },
         {
           "ps": 0.5,
@@ -43508,6 +43508,16 @@
     "002475": {
       "name": "立讯精密",
       "records": [
+        {
+          "ps": 0.0600549,
+          "planText": "10派0.600549元(含税,扣税后0.540494元)",
+          "planDate": "2026-10-30",
+          "recordDate": "2026-12-22",
+          "exDate": "2026-12-23",
+          "progress": "实施分配",
+          "reportDate": "2026-09-30",
+          "divYield": 0.12664466470000002
+        },
         {
           "ps": 0.10992310000000001,
           "planText": "10派1.099231元(含税,扣税后0.989308元)",
