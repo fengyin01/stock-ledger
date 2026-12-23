@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "source": "eastmoney RPT_SHAREBONUS_DET (snapshot)",
   "stocks": {
     "300014": {
@@ -29432,7 +29432,7 @@
           "exDate": "2026-12-25",
           "progress": "实施分配",
           "reportDate": "2026-09-30",
-          "divYield": 1.3913580247000001
+          "divYield": 1.4109546166
         },
         {
           "ps": 0.07793,
@@ -34466,7 +34466,7 @@
           "exDate": "1992-03-23",
           "progress": "实施分配",
           "reportDate": "1991-12-31",
-          "divYield": 1.677852349
+          "divYield": 1.652892562
         },
         {
           "ps": 0.3,
@@ -38201,7 +38201,7 @@
           "exDate": "2026-12-28",
           "progress": "实施分配",
           "reportDate": "2026-09-30",
-          "divYield": 0.9332711153000001
+          "divYield": 0.9331840239
         },
         {
           "ps": 3.4,
