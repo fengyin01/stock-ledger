@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "source": "eastmoney RPT_SHAREBONUS_DET (snapshot)",
   "stocks": {
     "300014": {
@@ -727,7 +727,7 @@
         },
         {
           "ps": 0.5,
-          "planText": "10派5.00元(含税)",
+          "planText": "10派5.00元(含税,扣税后4.50元)",
           "planDate": "2026-04-28",
           "recordDate": "2026-06-03",
           "exDate": "2026-06-04",
@@ -14887,7 +14887,7 @@
         },
         {
           "ps": 0.18,
-          "planText": "10派1.80元(含税)",
+          "planText": "10派1.80元(含税,扣税后1.62元)",
           "planDate": "2026-03-27",
           "recordDate": "2026-07-08",
           "exDate": "2026-07-09",
@@ -30392,7 +30392,7 @@
           "exDate": "2015-10-14",
           "progress": "实施分配",
           "reportDate": "2015-06-30",
-          "divYield": 1.4958863126
+          "divYield": null
         },
         {
           "ps": 0.3,
@@ -30402,7 +30402,7 @@
           "exDate": "2015-05-21",
           "progress": "实施分配",
           "reportDate": "2014-12-31",
-          "divYield": null
+          "divYield": 0.7479431563
         },
         {
           "ps": 0.5,
@@ -38470,7 +38470,7 @@
       "records": [
         {
           "ps": 0.8,
-          "planText": "10派8.00元(含税)",
+          "planText": "10派8.00元(含税,扣税后7.20元)",
           "planDate": "2026-03-25",
           "recordDate": "2026-04-28",
           "exDate": "2026-04-29",
@@ -46915,7 +46915,7 @@
       "records": [
         {
           "ps": 0.2,
-          "planText": "10派2.00元(含税)",
+          "planText": "10派2.00元(含税,扣税后1.80元)",
           "planDate": "2026-03-31",
           "recordDate": "2026-07-21",
           "exDate": "2026-07-22",
